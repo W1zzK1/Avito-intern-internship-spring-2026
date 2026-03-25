@@ -1,0 +1,12 @@
+POST http://localhost:8080/bookings/create
+accept: application/json
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoiMDAwMDAwMDAtMDAwMC0wMDAwLTAwMDAtMDAwMDAwMDAwMDAyIiwicm9sZSI6InVzZXIiLCJleHAiOjE3NzQ0NjY2MjYsImlhdCI6MTc3NDM4MDIyNn0.isuUlW4X6ZUC7_OGBXVeQWte7hA1P7LCJHLlF4ipjNY
+
+
+{
+  "slotId": "ab881b3d-c56b-4e0a-8aee-d3665ad7abb6",
+  "createConferenceLink": false
+}
+
+###

@@ -1,0 +1,9 @@
+POST http://localhost:8080/dummyLogin
+accept: application/json
+Content-Type: application/json
+
+{
+  "role": "admin"
+}
+
+###

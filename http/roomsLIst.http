@@ -1,0 +1,4 @@
+GET http://localhost:8080/rooms/list
+accept: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoiMWE2M2I0NDctYzNmOS00NGM1LThhZWQtYjBjZmFhM2M0ZmU2Iiwicm9sZSI6InVzZXIiLCJleHAiOjE3NzQ1MzAyODgsImlhdCI6MTc3NDQ0Mzg4OH0.LfaSMvmZh6T-ptX7BQKtpPzR8uyTaj9GefxcAnntTXs
+###

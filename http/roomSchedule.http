@@ -1,0 +1,15 @@
+POST http://localhost:8080/rooms/d318cbcd-8d71-4fcf-a1da-c33eac5bd2d8/schedule/create
+accept: application/json
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoiMDAwMDAwMDAtMDAwMC0wMDAwLTAwMDAtMDAwMDAwMDAwMDAxIiwicm9sZSI6ImFkbWluIiwiZXhwIjoxNzc0NDY3MjI1LCJpYXQiOjE3NzQzODA4MjV9.Z774FbG_EGyA8P78IEJ3Dps4b8RB_-4hu715IZDe5mQ
+
+{
+  "roomId": "d318cbcd-8d71-4fcf-a1da-c33eac5bd2d8",
+  "daysOfWeek": [
+    1, 2, 3, 5, 6, 7
+  ],
+  "startTime": "10:00",
+  "endTime": "19:00"
+}
+
+###

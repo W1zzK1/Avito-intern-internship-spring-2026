@@ -1,0 +1,6 @@
+GET http://localhost:8080/bookings/my
+accept: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoiMDAwMDAwMDAtMDAwMC0wMDAwLTAwMDAtMDAwMDAwMDAwMDAyIiwicm9sZSI6InVzZXIiLCJleHAiOjE3NzQ0NjY2MjYsImlhdCI6MTc3NDM4MDIyNn0.isuUlW4X6ZUC7_OGBXVeQWte7hA1P7LCJHLlF4ipjNY
+
+
+###

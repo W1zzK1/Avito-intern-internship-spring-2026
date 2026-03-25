@@ -1,0 +1,5 @@
+GET http://localhost:8080/bookings/list?page=1&pageSize=20
+accept: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoiMDAwMDAwMDAtMDAwMC0wMDAwLTAwMDAtMDAwMDAwMDAwMDAxIiwicm9sZSI6ImFkbWluIiwiZXhwIjoxNzc0NDY3MjI1LCJpYXQiOjE3NzQzODA4MjV9.Z774FbG_EGyA8P78IEJ3Dps4b8RB_-4hu715IZDe5mQ
+
+###
